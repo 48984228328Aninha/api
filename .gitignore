@@ -1,0 +1,16 @@
+
+# Ignore node modules
+node_modules/
+
+# Ignore environment variables
+.env
+
+# Ignore Prisma generated files
+prisma/generated/
+
+# Ignore logs
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
